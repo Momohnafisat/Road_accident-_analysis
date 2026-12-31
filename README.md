@@ -12,7 +12,7 @@ Road accidents cost lives, cause injuries and put pressure on health and emergen
 
 This project turns road accident records into a single dashboard that shows how severe accidents are, how many people are hurt, which days are busiest, and which roads and junctions are most dangerous.
  ## Dashboard Preview
-![My Dashboard](Road Accident Analysis dashboard.png)
+![My Dashboard](Road_accident_analysis_dashboard.png)
 ## Objectives
 
 1. **Understand accident patterns:** show how accidents are spread across days of the week, road types and junction types.
